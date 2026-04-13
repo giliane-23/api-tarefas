@@ -1,31 +1,44 @@
-# API de Tarefas
+# 📌 API de Tarefas
 
-API REST desenvolvida com Spring Boot para gerenciamento de tarefas.
+API REST desenvolvida com **Spring Boot** para gerenciamento de tarefas.
 
-## 🚀 Tecnologias
+---
+
+## 🚀 Tecnologias utilizadas
+
 - Java
 - Spring Boot
 - MySQL
+- Maven
+
+---
 
 ## 📌 Funcionalidades
-- Criar tarefa
-- Listar tarefas
-- Atualizar tarefa
-- Deletar tarefa
+
+✔ Criar tarefas  
+✔ Listar todas as tarefas  
+✔ Atualizar tarefas  
+✔ Deletar tarefas  
+
+---
 
 ## 📡 Endpoints
 
-GET /tarefas  
-POST /tarefas  
-PUT /tarefas/{id}  
-DELETE /tarefas/{id}
+| Método | Endpoint | Descrição |
+|--------|--------|-----------|
+| GET | /tarefas | Listar tarefas |
+| POST | /tarefas | Criar tarefa |
+| PUT | /tarefas/{id} | Atualizar tarefa |
+| DELETE | /tarefas/{id} | Deletar tarefa |
 
-## ▶️ Como rodar o projeto
+---
 
-1. Clone o repositório
-2. Configure o banco no application.properties
-3. Rode a aplicação
+## 🧪 Exemplo de requisição
 
-## 💡 Objetivo
+### Criar tarefa
 
-Projeto desenvolvido para prática de backend e APIs REST.
+```json
+{
+  "nome": "Estudar Spring Boot",
+  "status": "PENDENTE"
+}
